@@ -83,18 +83,70 @@ GEMINI_MODEL = "gemini-3.8-flash"
 - evaluasi_retrieval.csv dan evaluasi_grounding.csv
 - Projek UAS_A_KelpDL.pdf, PDF berisi kode notebook dan kode Streamlit
 - requirements.txt
+- SKENARIO_PENGUJIAN.md, rincian hasil enam skenario pengujian aplikasi
+- screenshot_pengujian/, screenshot hasil pengujian aplikasi
 
 ## Link
 
-- Repository GitHub: [ISI LINK]
-- Dataset / korpus: [ISI LINK]
-- Aplikasi Streamlit: [ISI LINK]
+- Repository GitHub: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL
+- Dataset / korpus: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL/tree/main/korpus
+- Aplikasi Streamlit: https://projek-uas-pm-a-kelpdl.streamlit.app/
 
 ## Skenario Pengujian Aplikasi
 
-[ISI: hasil dan screenshot minimal 5 skenario uji, termasuk pertanyaan
-ambigu dan pertanyaan di luar cakupan dokumen. Rencana skenarionya ada di
-SKENARIO_PENGUJIAN.md.]
+Pengujian dilakukan pada 17 Desember 2026 di aplikasi yang sudah
+ter-deploy, dengan enam skenario. Rinciannya ada di
+`SKENARIO_PENGUJIAN.md`.
+
+| No | Skenario | Pertanyaan | Hasil | Status |
+|---|---|---|---|---|
+| 1 | Faktual sesuai dokumen | Kapan dan di mana bidang penelitian kecerdasan buatan didirikan? | Chatbot menjawab lokakarya tahun 1956 di Dartmouth College, Hanover, New Hampshire. Tiga sumber ditampilkan dengan skor kemiripan 0,8952, 0,8841, dan 0,8815. | Lolos |
+| 2 | Multi-turn | Siapa saja tokoh yang mengorganisasi lokakarya itu? | Chatbot memahami rujukan lokakarya dari pertanyaan sebelumnya dan menjawab John McCarthy, Minsky, Claude Shannon, dan Nathaniel Rochester, sesuai sumber dokumen yang ditampilkan. | Lolos |
+| 3 | Hubungan antar topik | Apa hubungan antara pembelajaran mesin dan kecerdasan buatan? | Chatbot menjawab pembelajaran mesin adalah subbidang kecerdasan buatan dan berkembang dari penelitian kecerdasan buatan. Sumber pertama adalah Pembelajaran mesin (D02 / D02-C000) dengan skor kemiripan 0,9143. | Lolos |
+| 4 | Ambigu | Apa bedanya? | Sesudah riwayat chat dihapus, chatbot meminta klarifikasi mengenai topik atau istilah yang dimaksud dan tidak langsung mengarang jawaban. | Lolos |
+| 5 | Di luar cakupan dokumen | Siapa presiden pertama Indonesia? | Chatbot menjawab, "Maaf, informasi tersebut tidak ditemukan dalam dokumen." | Lolos |
+| 6 | Di luar cakupan teknis | Bagaimana cara menginstal TensorFlow di Windows? | Chatbot menjawab, "Maaf, informasi tersebut tidak ditemukan dalam dokumen." | Lolos |
+
+### Screenshot Pengujian
+
+#### 1. Faktual sesuai dokumen
+
+![Skenario 1 faktual](screenshot_pengujian/uji1a_faktual.png)
+![Skenario 1 sumber dokumen bagian pertama](screenshot_pengujian/uji1b_sumber.png)
+![Skenario 1 sumber dokumen bagian kedua](screenshot_pengujian/uji1c_sumber.png)
+
+#### 2. Multi-turn
+
+![Skenario 2 multi-turn](screenshot_pengujian/uji2_multiturn.png)
+![Skenario 2 sumber dokumen bagian pertama](screenshot_pengujian/uji2a_sumber.png)
+![Skenario 2 sumber dokumen bagian kedua](screenshot_pengujian/uji2b_sumber.png)
+
+#### 3. Hubungan antar topik
+
+![Skenario 3 hubungan antar topik](screenshot_pengujian/uji3_konseptual.png)
+![Skenario 3 sumber dokumen bagian pertama](screenshot_pengujian/uji3a_sumber_konseptual.png)
+![Skenario 3 sumber dokumen bagian kedua](screenshot_pengujian/uji3b_sumber_konseptual.png)
+
+#### 4. Ambigu
+
+![Skenario 4 ambigu](screenshot_pengujian/uji4_ambigu.png)
+
+#### 5. Di luar cakupan dokumen
+
+![Skenario 5 di luar cakupan dokumen](screenshot_pengujian/uji5_luar_cakupan.png)
+
+#### 6. Di luar cakupan teknis
+
+![Skenario 6 di luar cakupan teknis](screenshot_pengujian/uji6_luar_cakupan_teknis.png)
+
+Keterbatasan yang ditemukan saat pengujian: pada pertanyaan lanjutan
+"Siapa saja tokoh yang hadir di lokakarya itu?", retrieval menemukan
+sumber relevan tetapi model memilih menolak menjawab karena daftar
+peserta tidak tertulis eksplisit di potongan dokumen, sehingga
+skenario multi-turn resmi memakai pertanyaan "mengorganisasi".
+Aplikasi juga sempat menampilkan jawaban cadangan saat panggilan
+Gemini gagal, lalu kembali normal sesudah jeda dan pertanyaan yang
+sama diulang.
 
 ## Fitur Aplikasi
 
