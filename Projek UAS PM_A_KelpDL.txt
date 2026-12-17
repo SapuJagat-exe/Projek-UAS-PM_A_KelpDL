@@ -2,6 +2,6 @@ Projek UAS Pembelajaran Mendalam - RAG Chatbot
 Kelas: A
 Kelompok: KelpDL
 
-Link Repository GitHub: [ISI LINK]
-Link Dataset / Korpus: [ISI LINK]
-Link Aplikasi Streamlit: [ISI LINK]
+Link Repository GitHub: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL
+Link Dataset / Korpus: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL/tree/main/korpus
+Link Aplikasi Streamlit: https://projek-uas-pm-a-kelpdl.streamlit.app/
