@@ -85,6 +85,10 @@ GEMINI_MODEL = "gemini-3.8-flash"
 - requirements.txt
 - SKENARIO_PENGUJIAN.md, rincian hasil enam skenario pengujian aplikasi
 - screenshot_pengujian/, screenshot hasil pengujian aplikasi
+- Projek UAS PM_A_KelpDL.txt, file link GitHub, dataset atau korpus, dan Streamlit Cloud
+- README.md, dokumentasi repository ini
+- .gitignore, daftar file lokal yang tidak di-commit
+- .streamlit/secrets.toml.example, contoh format Secrets tanpa API key asli
 
 ## Link
 

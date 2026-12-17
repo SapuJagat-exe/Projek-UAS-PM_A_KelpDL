@@ -78,8 +78,6 @@ def muat_index_dan_chunk():
     chunks = []
     for i, text in enumerate(texts):
         judul = titles[i]
-        if judul == "Pemelajaran dalam":
-            judul = "Pembelajaran mendalam"
         chunks.append(
             {
                 "text": text,
