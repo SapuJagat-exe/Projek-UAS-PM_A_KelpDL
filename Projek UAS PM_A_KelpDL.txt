@@ -1,6 +1,9 @@
 Projek UAS Pembelajaran Mendalam - RAG Chatbot
 Kelas: A
 Kelompok: KelpDL
+1. Donalea Agnes Putri Ony Tari - 240712773 (Orang 1: Data dan Evaluasi)
+2. Putu Bagus Susila Dinata Pranoto - 240712772 (Orang 2: Pipeline RAG)
+3. Nathanael Kahisa Wojtyla - 240712817 (Orang 3: Aplikasi dan Deployment)
 
 Link Repository GitHub: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL
 Link Dataset / Korpus: https://github.com/SapuJagat-exe/Projek-UAS-PM_A_KelpDL/tree/main/korpus
